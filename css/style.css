@@ -176,6 +176,14 @@ a:focus {
     padding: 15px!important;
 }
 
+.navbar .navbar-brand {
+    font-weight: 600;
+}
+
+.navbar .navbar-brand .securix {
+    color: #FF9574;
+}
+
 .navbar-nav .nav-link {
     /* font-family: 'Montserrat', sans-serif; */
     font-weight: 600;
@@ -472,7 +480,15 @@ a:focus {
 .about {
     position: relative;
     width: 100%;
-    padding: 45px 0;
+    padding: 20px 0 15px 0;
+}
+
+.about .headline {
+    text-align: center;
+    font-weight: 900;
+    font-size: 25px;
+    color: #FF9574;
+    padding: 10px 0;
 }
 
 .about .section-header {
